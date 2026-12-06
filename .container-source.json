@@ -1,0 +1,7 @@
+{
+  "schema": 1,
+  "distribution": "Fedora",
+  "upstream": "https://forge.fedoraproject.org/releng/kiwi-descriptions.git",
+  "ref": "rawhide",
+  "revision": "fe5ede47da4aa161c140295196e9ba56d735ad90"
+}
